@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content ="width=device-width, initial-scale=1.0">
+    <title>Samévangile - Musique</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <img src="MES SON/image/logo.PNG" alt="Samévangile logo" class="logo">
+    <h1>Espace Musique</h1>
+</header>
+
+<nav>
+    <a href="index.html">Accueil</a>
+    <a href="musique.html">Musique</a>
+    <a href="apropos.html">apropos</a>
+    <a href="contact.html">Contact</a>
+    <a href="video.html">Video</a>
+<section>
+
+    <div class="son">
+
+        <h2>titre: La présence De Dieu</h2>
+
+         <audio controls>
+            <source src="MES SON/image/audio.mp3" type="audio/mpeg">
+         </audio>
+    </div>
+    <a href="MES SON/image/audio.mp3" download>
+        <button>Téléchager ma musique</button>
+    </a>
+
+<audio id="son" src="MES SON/image/audio.mp3"></audio>
+
+<button onclik="toggle()"> ▶️ play / ⏸️ pause</button>
+
+<script>
+    function toggle(){
+        let audio = document.getELEmentById("son");
+
+        if(audio.pause){
+            audio.play();
+            }else{
+                audio.pause();
+            }
+            }
+</script>
+</section>
+
+
+
+      <p>© 2026 Samévangile - tous droits réservés</p>
+</footers>
+
+</body>
+</html>
